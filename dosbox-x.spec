@@ -7,8 +7,8 @@ Version: 2026.12.01
 Release: 1
 License: GPL-2.0-or-later
 Group: Emulators
-Url: https://dosbox-x.com
-Source0: https://github.com/joncampbell123/dosbox-x/archive/refs/tags/%{name}-%{name}-v%{version}.tar.gz
+Url: https://github.com/joncampbell123/dosbox-x/
+Source0: https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v%{version}.tar.gz
 BuildRequires: autoconf
 BuildRequires: automake
 BuildRequires: chrpath
